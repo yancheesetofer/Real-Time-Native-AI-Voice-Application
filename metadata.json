@@ -1,0 +1,7 @@
+{
+  "name": "AI Native Real Time Convo experiment",
+  "description": "Asisten AI real-time yang berbicara dan mengerti Bahasa Indonesia, dibangun dengan Next.js dan Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
